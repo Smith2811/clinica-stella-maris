@@ -17,8 +17,7 @@ Sistema web full-stack para la gestión integral de citas médicas de la Clínic
 |---|---|
 | Giron Garcia, Richard Smith | Desarrollador Full-Stack |
 | Lizarme Navarro, Miguel Angel Adrian | Desarrollador Full-Stack |
-| Vilca Salazar, Josías Joaquín | Desarrollador Full-Stack |
-| Chugnas Lupuchi, Diego Augusto | Desarrollador Full-Stack |
+
 
 **Docente:** Gutierrez Marin, Glicerio Jesus  
 **Curso:** Curso Integrador I: Sistemas Software  
